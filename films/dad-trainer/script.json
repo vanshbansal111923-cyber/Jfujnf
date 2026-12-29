@@ -1,0 +1,189 @@
+{
+ "title": "What if your father was secretly training you for 12 years?",
+ "approved": true,
+ "voice_engine": "kokoro",
+ "voices": {
+  "N": {
+   "name": "narrator",
+   "kokoro": "am_michael",
+   "speed": 1.12,
+   "elevenlabs": ""
+  },
+  "D": {
+   "name": "dad",
+   "kokoro": "am_onyx",
+   "speed": 0.95,
+   "elevenlabs": ""
+  },
+  "H": {
+   "name": "you",
+   "kokoro": "am_puck",
+   "speed": 1.1,
+   "elevenlabs": ""
+  },
+  "M": {
+   "name": "mom",
+   "kokoro": "af_bella",
+   "speed": 1.0,
+   "elevenlabs": ""
+  }
+ },
+ "story": {
+  "secret": "Every chore from Dad is training",
+  "clues": [
+   "flying egg",
+   "keys on the fridge",
+   "broken car"
+  ],
+  "disaster": "A piano rolls at a little girl",
+  "big_moment": "One hand stops it",
+  "twist": "Mom's training starts tonight"
+ },
+ "lines": [
+  {
+   "id": "n1",
+   "who": "N",
+   "text": "What if your father was secretly training you for twelve years?",
+   "gap": 0.15
+  },
+  {
+   "id": "n2",
+   "who": "N",
+   "text": "At breakfast, he throws an egg at you.",
+   "gap": 0.15
+  },
+  {
+   "id": "d1",
+   "who": "D",
+   "text": "Oops.",
+   "gap": 0.5
+  },
+  {
+   "id": "n3",
+   "who": "N",
+   "text": "He says that every single morning.",
+   "gap": 0.15
+  },
+  {
+   "id": "n4",
+   "who": "N",
+   "text": "He loses his keys on top of the fridge.",
+   "gap": 0.15
+  },
+  {
+   "id": "d2",
+   "who": "D",
+   "text": "Jump for them. My back hurts.",
+   "gap": 0.15
+  },
+  {
+   "id": "n5",
+   "who": "N",
+   "text": "His back is fine.",
+   "gap": 0.15
+  },
+  {
+   "id": "n6",
+   "who": "N",
+   "text": "And every Sunday, his car breaks down.",
+   "gap": 0.15
+  },
+  {
+   "id": "d3",
+   "who": "D",
+   "text": "Push, kid. Lower. Use your legs.",
+   "gap": 0.15
+  },
+  {
+   "id": "h1",
+   "who": "H",
+   "text": "Dad, is the brake on?",
+   "gap": 0.15
+  },
+  {
+   "id": "d4",
+   "who": "D",
+   "text": "Maybe.",
+   "gap": 0.8
+  },
+  {
+   "id": "n7",
+   "who": "N",
+   "text": "You think he is just strange.",
+   "gap": 0.15
+  },
+  {
+   "id": "n8",
+   "who": "N",
+   "text": "Then, one Tuesday, you hear a scream.",
+   "gap": 0.15
+  },
+  {
+   "id": "n9",
+   "who": "N",
+   "text": "A piano is rolling down your street.",
+   "gap": 0.15
+  },
+  {
+   "id": "n10",
+   "who": "N",
+   "text": "A little girl is right in its way.",
+   "gap": 0.15
+  },
+  {
+   "id": "n11",
+   "who": "N",
+   "text": "You look at Dad. He is eating a sandwich.",
+   "gap": 0.15
+  },
+  {
+   "id": "d5",
+   "who": "D",
+   "text": "My back hurts.",
+   "gap": 0.15
+  },
+  {
+   "id": "n12",
+   "who": "N",
+   "text": "You run. You jump over a fence.",
+   "gap": 0.4
+  },
+  {
+   "id": "n13",
+   "who": "N",
+   "text": "You get low. You use your legs.",
+   "gap": 0.4
+  },
+  {
+   "id": "n14",
+   "who": "N",
+   "text": "One hand. The piano stops.",
+   "gap": 0.15
+  },
+  {
+   "id": "h2",
+   "who": "H",
+   "text": "How did I do that?",
+   "gap": 1.2
+  },
+  {
+   "id": "d6",
+   "who": "D",
+   "text": "Twelve years. Not bad.",
+   "gap": 0.15
+  },
+  {
+   "id": "n15",
+   "who": "N",
+   "text": "Then Mom takes away his sandwich.",
+   "gap": 0.15
+  },
+  {
+   "id": "m1",
+   "who": "M",
+   "text": "Cute. My training starts tonight.",
+   "gap": 0.5
+  }
+ ],
+ "tail": 1.3
+}

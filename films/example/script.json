@@ -1,0 +1,25 @@
+{
+  "title": "What if your grandma was 100 times stronger than you?",
+  "approved": true,
+  "voice_engine": "kokoro",
+  "voices": {
+    "N": { "name": "narrator", "kokoro": "am_michael", "speed": 1.12, "elevenlabs": "" },
+    "H": { "name": "hero", "kokoro": "am_puck", "speed": 1.12, "elevenlabs": "" },
+    "G": { "name": "grandma", "kokoro": "bf_isabella", "speed": 0.92, "elevenlabs": "" }
+  },
+  "story": {
+    "secret": "Grandma is 100 times stronger than you, and she never told you.",
+    "clues": ["She holds the fridge up with one hand while she cleans.", "The pickle jar nobody can open.", "She calls it a little help."],
+    "disaster": "You cannot open the jar.",
+    "big_moment": "Grandma taps the lid with one finger. BOOM.",
+    "twist": "It was her weak hand."
+  },
+  "lines": [
+    { "id": "n1", "who": "N", "text": "What if your grandma was one hundred times stronger than you?", "gap": 0.1 },
+    { "id": "h1", "who": "H", "text": "Grandma! It won't open!", "gap": 0.2 },
+    { "id": "g1", "who": "G", "text": "Let me help you, dear.", "gap": 0.2 },
+    { "id": "h2", "who": "H", "text": "How did you do that?!", "gap": 2.6 },
+    { "id": "g2", "who": "G", "text": "That was my weak hand.", "gap": 0.35 }
+  ],
+  "tail": 1.3
+}

@@ -1,0 +1,21 @@
+{
+  "title": "What if YOU ... ?",
+  "approved": false,
+  "voice_engine": "kokoro",
+  "voices": {
+    "N": { "name": "narrator", "kokoro": "am_michael", "speed": 1.12, "elevenlabs": "" },
+    "H": { "name": "hero", "kokoro": "am_puck", "speed": 1.12, "elevenlabs": "" }
+  },
+  "story": {
+    "secret": "",
+    "clues": ["", "", ""],
+    "disaster": "",
+    "big_moment": "",
+    "twist": ""
+  },
+  "lines": [
+    { "id": "n1", "who": "N", "text": "What if you ... ?", "gap": 0.1 },
+    { "id": "h1", "who": "H", "text": "Wait. What?!", "gap": 0.25 }
+  ],
+  "tail": 1.3
+}

@@ -1,0 +1,1 @@
+Put your own sounds here (wav or mp3). bark.wav can then be used as: bark

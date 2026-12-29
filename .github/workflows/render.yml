@@ -1,0 +1,27 @@
+name: Render video
+on:
+  workflow_dispatch:
+    inputs:
+      quality:
+        description: draft is quick and small, full is 1080p
+        type: choice
+        options: [draft, full]
+        default: draft
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r requirements.txt
+      - run: python -m playwright install --with-deps chromium
+      - run: python tools/render.py dad-trainer --software --no-stills-first ${{ inputs.quality == 'draft' && '--draft' || '' }}
+      - run: mkdir out && find . -name '*.mp4' -not -path '*/.work/*' -not -path './out/*' -exec cp {} out/ \;
+      - uses: actions/upload-artifact@v4
+        with:
+          name: video
+          path: out/*.mp4
+          if-no-files-found: error

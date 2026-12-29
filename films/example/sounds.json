@@ -1,0 +1,13 @@
+{
+  "silence": [{ "before": "shot:6", "seconds": 0.7 }],
+  "sounds": [
+    { "name": "sparkle", "at": "shot:2+0.45" },
+    { "name": "swish", "at": "shot:4+0.6" },
+    { "name": "crash", "at": "shot:6" },
+    { "name": "whoosh", "at": "shot:6+0.3" },
+    { "name": "sparkle", "at": "shot:9+0.55" },
+    { "name": "tap", "at": "shot:10+0.42", "gain": -8 },
+    { "name": "ding", "at": "shot:10+0.44", "gain": -18 }
+  ],
+  "music": []
+}

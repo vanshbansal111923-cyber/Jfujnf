@@ -1,0 +1,7 @@
+{ "silence": [{ "before": "shot:21", "seconds": 0.7 }],
+  "sounds": [
+    { "name": "swish", "at": "shot:2+0.9" }, { "name": "pop", "at": "shot:4+0.2" }, { "name": "boing", "at": "shot:6+0.2" },
+    { "name": "engine", "at": "shot:8", "gain": -18 }, { "name": "steps", "at": "shot:18+0.2" },
+    { "name": "riser", "until": "shot:21", "gain": -16 }, { "name": "crash", "at": "shot:21" },
+    { "name": "swish", "at": "shot:25+0.6" }, { "name": "sparkle", "at": "shot:26+1.3" }
+  ], "music": [] }
